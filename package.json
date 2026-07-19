@@ -1,0 +1,14 @@
+{
+  "name": "rabbitmq-simple",
+  "version": "1.0.0",
+  "description": "Sistem RabbitMQ sederhana dengan Node.js",
+  "main": "index.js",
+  "scripts": {
+    "producer": "node producer.js",
+    "consumer": "node consumer.js"
+  },
+  "dependencies": {
+    "amqplib": "0.10.4",
+    "dotenv": "16.4.5"
+  }
+}
